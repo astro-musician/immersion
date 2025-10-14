@@ -1,0 +1,15 @@
+axes.titlesize : 20
+axes.labelsize : 15
+axes.linewidth : 0.5
+xtick.top : True
+ytick.right : True
+xtick.labelsize : 12
+ytick.labelsize : 12
+xtick.direction : in
+ytick.direction : in
+legend.fontsize : 15
+
+### Fonts
+
+mathtext.fontset : cm
+font.family : serif
