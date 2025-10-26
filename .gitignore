@@ -1,2 +1,5 @@
 .immersion-env
 test*
+data/*
+*.pdf
+cartes_univers/*
